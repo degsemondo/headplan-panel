@@ -8,7 +8,7 @@
     <div>
       <p class="hp-eyebrow">Head plan</p>
       <p class="hp-product" data-f="C_ProductGESE"></p>
-      <p class="hp-sub"><span data-f="C_Customer"></span> &middot; category <span data-f="C_BaiumCategory"></span></p>
+      <p class="hp-sub"><span data-f="C_Customer"></span> &middot; Category <span data-f="C_BaiumCategory"></span></p>
     </div>
     <div class="hp-deliver">
       <p class="hp-deliver-lab">Ready for shipment</p>
@@ -24,17 +24,19 @@
   </div>
 
   <!-- ============ TIMELINE RAIL (drawn by Script from the dated milestones) ============ -->
-  <svg id="hp-tl" class="hp-tl" viewBox="0 0 640 138" role="img" aria-label="Phased schedule timeline"></svg>
+  <!--<svg id="hp-tl" class="hp-tl" viewBox="0 0 640 138" role="img" aria-label="Phased schedule timeline"></svg> -->
 
   <!-- ============ PRODUCT / ORDER IDENTITY ============ -->
   <div class="hp-grid divided">
     <div><p class="hp-label">Equipment ID</p><p class="hp-value" data-f="C_SAPProjectID"></p></div>
-    <div><p class="hp-label">SAP Project ID</p><p class="hp-value" data-f="C_SAPProjectID2"></p></div>
-    <div><p class="hp-label">Item no (first level)</p><p class="hp-value" data-f="C_ItemNumber"></p></div>
+    <div><p class="hp-label">SAP Project ID</p><p class="hp-value" data-f="C_SAPProjectID1"></p></div>
+    <div><p class="hp-label">Equipment BOM</p><p class="hp-value" data-f="C_ItemNumber"></p></div>
     <div><p class="hp-label">Chamber item no</p><p class="hp-value" data-f="C_MekSMST"></p></div>
-    <div><p class="hp-label">Country</p><p class="hp-value" data-f="C_Country"></p></div>
-    <div><p class="hp-label">Installation country</p><p class="hp-value" data-todo="InstallationCountry"></p></div>
-    <div><p class="hp-label">Production line</p><p class="hp-value" data-f="C_ProductionLine"></p></div>
+    <div><p class="hp-label">SSU</p><p class="hp-value" data-f="C_SSU"></p></div>
+    <div><p class="hp-label">Country</p><p class="hp-value" data-f="Country"></p></div>
+    <div><p class="hp-label">Production line</p><p class="hp-value" data-f="C_GESEProductionline"></p></div>
+    <div><p class="hp-label">Passivation</p><p class="hp-value" data-f="C_Passivation"></p></div>
+    <div><p class="hp-label">Control system</p><p class="hp-value" data-f="C_ControlSystem"></p></div>
   </div>
 
   <!-- ============ TEAM ============ -->
@@ -54,7 +56,7 @@
   <div class="hp-sched">
 
     <div class="hp-phase">
-      <span class="hp-chip hp-chip-design">Design </span><span class="hp-chip-note">planned finishing date</span>
+      <span class="hp-chip hp-chip-design">Design </span><span class="hp-chip-note">planned finishing date</span> 
      <!--/Robert test-->
 
 <div class="hp-ms-grid">
@@ -153,8 +155,8 @@
   </div>
 </div>
 </div>
-
-
+      
+      
     <div class="hp-phase">
       <span class="hp-chip hp-chip-mfg">Pressure Vessel manufacturing </span><span class="hp-chip-note">starting date</span>
       <div class="hp-ms-grid">
@@ -164,7 +166,7 @@
 
     <div class="hp-ms-date hp-date"
          data-code="0310"
-         data-datefield="C_SAPEndDate"
+         data-datefield="C_SAPStartDate"
          data-phase="mfg"
          data-label="PV manufacturing">
     </div>
@@ -172,11 +174,11 @@
       Planview:
       <span class="hp-plan-date hp-date"
             data-code="0310"
-            data-datefield="DueDate">
+            data-datefield="StartDate">
       </span>
       <span class="hp-variance hp-date"
             data-code="0310"
-            data-datefield="C_SAPDueDateVariance">;
+            data-datefield="C_SAPStartDateVariance">;
             </span>
     </div>
   </div>
@@ -193,7 +195,7 @@
 
     <div class="hp-ms-date hp-date"
          data-code="0420"
-         data-datefield="C_SAPEndDate"
+         data-datefield="C_SAPStartDate"
          data-phase="assembly"
          data-label="Mech assembly">
     </div>
@@ -201,11 +203,11 @@
       Planview:
       <span class="hp-plan-date hp-date"
             data-code="0420"
-            data-datefield="DueDate">
+            data-datefield="StartDate">
       </span>
       <span class="hp-variance hp-date"
-            data-code="1420"
-            data-datefield="C_SAPDueDateVariance">;
+            data-code="0420"
+            data-datefield="C_SAPStartDateVariance">;
             </span>
     </div>
   </div>
@@ -216,7 +218,7 @@
 
     <div class="hp-ms-date hp-date"
          data-code="0410"
-         data-datefield="C_SAPEndDate"
+         data-datefield="C_SAPStartDate"
          data-phase="assembly"
          data-label="Electrical assembly">
     </div>
@@ -224,11 +226,11 @@
       Planview:
       <span class="hp-plan-date hp-date"
             data-code="0410"
-            data-datefield="DueDate">
+            data-datefield="StartDate">
       </span>
       <span class="hp-variance hp-date"
             data-code="0410"
-            data-datefield="C_SAPDueDateVariance">;
+            data-datefield="C_SAPStartDateVariance">;
             </span>
     </div>
   </div>
@@ -238,7 +240,7 @@
 
     <div class="hp-ms-date hp-date"
          data-code="0510"
-         data-datefield="C_SAPEndDate"
+         data-datefield="C_SAPStartDate"
          data-phase="assembly"
          data-label="Testing">
     </div>
@@ -246,11 +248,11 @@
       Planview:
       <span class="hp-plan-date hp-date"
             data-code="0510"
-            data-datefield="DueDate">
+            data-datefield="StartDate">
       </span>
       <span class="hp-variance hp-date"
             data-code="0510"
-            data-datefield="C_SAPDueDateVariance">;
+            data-datefield="C_SAPStartDateVariance">;
             </span>
     </div>
   </div>
@@ -261,7 +263,7 @@
 
     <div class="hp-ms-date hp-date"
          data-code="0511"
-         data-datefield="C_SAPEndDate"
+         data-datefield="C_SAPStartDate"
          data-phase="assembly"
          data-label="PreQ">
     </div>
@@ -269,11 +271,11 @@
       Planview:
       <span class="hp-plan-date hp-date"
             data-code="0511"
-            data-datefield="DueDate">
+            data-datefield="StartDate">
       </span>
       <span class="hp-variance hp-date"
             data-code="0511"
-            data-datefield="C_SAPDueDateVariance">;
+            data-datefield="C_SAPStartDateVariance">;
             </span>
     </div>
   </div>
@@ -283,7 +285,7 @@
 
     <div class="hp-ms-date hp-date"
          data-code="0520"
-         data-datefield="C_SAPEndDate"
+         data-datefield="C_SAPStartDate"
          data-phase="assembly"
          data-label="FAT">
     </div>
@@ -291,11 +293,11 @@
       Planview:
       <span class="hp-plan-date hp-date"
             data-code="0520"
-            data-datefield="DueDate">
+            data-datefield="StartDate">
       </span>
       <span class="hp-variance hp-date"
             data-code="0520"
-            data-datefield="C_SAPDueDateVariance">;
+            data-datefield="C_SAPStartDateVariance">;
             </span>
     </div>
   </div>
@@ -306,7 +308,7 @@
 
     <div class="hp-ms-date hp-date"
          data-code="0620"
-         data-datefield="C_SAPEndDate"
+         data-datefield="C_SAPStartDate"
          data-phase="assembly"
          data-label="Unit ready">
     </div>
@@ -314,11 +316,11 @@
       Planview:
       <span class="hp-plan-date hp-date"
             data-code="0620"
-            data-datefield="DueDate">
+            data-datefield="StartDate">
       </span>
       <span class="hp-variance hp-date"
             data-code="0620"
-            data-datefield="C_SAPDueDateVariance">;
+            data-datefield="C_SAPStartDateVariance">;
             </span>
     </div>
   </div>
@@ -329,7 +331,7 @@
 
     <div class="hp-ms-date hp-date"
          data-code="0630"
-         data-datefield="C_SAPEndDate"
+         data-datefield="C_SAPStartDate"
          data-phase="assembly"
          data-label="Ready for shipment">
     </div>
@@ -337,11 +339,11 @@
       Planview:
       <span class="hp-plan-date hp-date"
             data-code="0630"
-            data-datefield="DueDate">
+            data-datefield="StartDate">
       </span>
       <span class="hp-variance hp-date"
             data-code="0630"
-            data-datefield="C_SAPDueDateVariance">;
+            data-datefield="C_SAPStartDateVariance">;
             </span>
     </div>
   </div>
@@ -370,6 +372,6 @@
     <p class="hp-label" style="margin-top:8px;">Log (also written to browser console as [HeadPlan] &hellip;)</p>
     <pre id="hp-dbg-log" class="hp-dbg-log"></pre>
   </fieldset>
-
+     
 
 </div>

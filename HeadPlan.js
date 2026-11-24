@@ -18,12 +18,12 @@ var SEL = 'SEL' + 'ECT', FRM = 'FR' + 'OM', WHR = 'WHE' + 'RE';
 var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
 /* project fields to read (display + the two needed for the External ID) */
-var PROJECT_FIELDS = 'C_ProductGESE,Country,C_BaiumCategory,C_SAPProjectID,C_Customer,' +
+var PROJECT_FIELDS = 'C_ProductGESE,Country,C_SSU, C_BaiumCategory,C_SAPProjectID,C_Customer,' +
   'C_ProjectManager,C_ProjectManager.Email,C_ProcessEngineer,C_ElectricalEngineer,' +
-  'C_ControlEngineer,C_MechanicalEngineer,C_SAPProjectID2,SYSID';
+  'C_ControlEngineer,C_MechanicalEngineer,C_SAPProjectID1,SYSID,C_GESEProductionline';
 /* fallback drops only the deep .Email traversal, keeps every display field */
-var PROJECT_FIELDS_MIN = 'C_ProductGESE,Country,C_BaiumCategory,C_SAPProjectID2,C_Customer,' +
-  'C_ProjectManager,C_ProcessEngineer,C_ElectricalEngineer,C_ControlEngineer,C_MechanicalEngineer,C_SAPProjectID2,SYSID';
+var PROJECT_FIELDS_MIN = 'C_ProductGESE,Country, C_SSU, C_BaiumCategory,C_SAPProjectID1,C_Customer,' +
+  'C_ProjectManager,C_ProcessEngineer,C_ElectricalEngineer,C_ControlEngineer,C_MechanicalEngineer,C_SAPProjectID1,SYSID,C_GESEProductionline';
 
 /* timeline phase tracks (order, colour, label colour, y-row) */
 var PHASES = [
