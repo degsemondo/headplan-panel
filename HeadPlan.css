@@ -44,6 +44,14 @@
 .hp-ms-date     { font-size:14px; font-weight:bold; color:#1c2b39; min-height:17px; }
 .hp-ms-lab      { font-size:12px; color:#5a6b7b; margin-top:1px; }
 
+.hp-plan-ref {
+  font-size:10px;
+  font-weight:normal;
+  line-height:1.2;
+  color:#1c2b39;
+  white-space:nowrap;
+}
+
 /* Indicator if Planview date is later than Head plan date */
 
 .hp-ms-late {
